@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-04T03:30:09.342Z",
-  "venue_features": 2976,
-  "raw_entries": 3293,
+  "generated_at": "2026-12-09T03:30:10.178Z",
+  "venue_features": 2978,
+  "raw_entries": 3295,
   "venues_with_multiple_boards": 161,
-  "country_from_coder": 2976,
+  "country_from_coder": 2978,
   "country_from_fallback": 0,
   "country_missing": 0,
-  "city_from_upstream": 1216,
-  "city_from_nearest": 1634,
+  "city_from_upstream": 1215,
+  "city_from_nearest": 1637,
   "city_missing": 126,
   "nearest_city_max_km": 25,
   "exclusions": {
@@ -29,9 +29,9 @@
   },
   "venue_links": {
     "defined": 1844,
-    "applied": 1841,
+    "applied": 1840,
     "matched_by_proximity": 1,
-    "unmatched": 0,
+    "unmatched": 1,
     "ambiguous": 2,
     "private_refused": 0,
     "rejected": 1,
@@ -39,14 +39,14 @@
     "by_provenance": {
       "official-chain-page": 121,
       "official-location-page": 669,
-      "official-site": 1051
+      "official-site": 1050
     }
   },
   "venue_hours": {
     "defined": 1351,
-    "applied": 1348,
+    "applied": 1347,
     "matched_by_proximity": 1,
-    "unmatched": 0,
+    "unmatched": 1,
     "ambiguous": 2,
     "private_refused": 0,
     "rejected": 1,
@@ -55,12 +55,12 @@
     "by_provenance": {
       "official-chain-page": 110,
       "official-location-page": 526,
-      "official-site": 712
+      "official-site": 711
     }
   },
   "per_board": {
-    "kilter": 1194,
-    "tension": 429,
+    "kilter": 1193,
+    "tension": 432,
     "grasshopper": 43,
     "decoy": 24,
     "soill": 12,
@@ -72,7 +72,7 @@
     "shinywall": 18
   },
   "per_source": {
-    "hangtime": 3149,
+    "hangtime": 3151,
     "curated": 114,
     "quantum": 12,
     "shinywall": 18
@@ -80,14 +80,14 @@
   "sources": {
     "hangtime": {
       "package": "@hangtime/climbing-boards",
-      "version": "1.0.154",
+      "version": "1.0.155",
       "counts": {
         "kilter": {
-          "kept": 1166,
+          "kept": 1165,
           "dropped": 0
         },
         "tension": {
-          "kept": 426,
+          "kept": 429,
           "dropped": 0
         },
         "grasshopper": {
