@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15T03:30:09.965Z",
-  "venue_features": 2986,
-  "raw_entries": 3303,
+  "generated_at": "2026-12-16T03:30:09.129Z",
+  "venue_features": 2987,
+  "raw_entries": 3304,
   "venues_with_multiple_boards": 161,
-  "country_from_coder": 2986,
+  "country_from_coder": 2987,
   "country_from_fallback": 0,
   "country_missing": 0,
-  "city_from_upstream": 1218,
+  "city_from_upstream": 1219,
   "city_from_nearest": 1642,
   "city_missing": 126,
   "nearest_city_max_km": 25,
@@ -29,37 +29,37 @@
   },
   "venue_links": {
     "defined": 1844,
-    "applied": 1840,
+    "applied": 1839,
     "matched_by_proximity": 1,
     "unmatched": 1,
     "ambiguous": 2,
     "private_refused": 0,
-    "rejected": 1,
+    "rejected": 2,
     "countries": 64,
     "by_provenance": {
       "official-chain-page": 121,
       "official-location-page": 669,
-      "official-site": 1050
+      "official-site": 1049
     }
   },
   "venue_hours": {
     "defined": 1351,
-    "applied": 1347,
+    "applied": 1346,
     "matched_by_proximity": 1,
     "unmatched": 1,
     "ambiguous": 2,
     "private_refused": 0,
-    "rejected": 1,
+    "rejected": 2,
     "countries": 60,
     "open_24h_days": 36,
     "by_provenance": {
       "official-chain-page": 110,
       "official-location-page": 526,
-      "official-site": 711
+      "official-site": 710
     }
   },
   "per_board": {
-    "kilter": 1196,
+    "kilter": 1197,
     "tension": 437,
     "grasshopper": 43,
     "decoy": 24,
@@ -72,7 +72,7 @@
     "shinywall": 18
   },
   "per_source": {
-    "hangtime": 3159,
+    "hangtime": 3160,
     "curated": 114,
     "quantum": 12,
     "shinywall": 18
@@ -80,10 +80,10 @@
   "sources": {
     "hangtime": {
       "package": "@hangtime/climbing-boards",
-      "version": "1.0.158",
+      "version": "1.0.159",
       "counts": {
         "kilter": {
-          "kept": 1168,
+          "kept": 1169,
           "dropped": 0
         },
         "tension": {
