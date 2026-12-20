@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-19T03:30:10.210Z",
-  "venue_features": 2988,
-  "raw_entries": 3305,
+  "generated_at": "2026-12-20T03:30:08.671Z",
+  "venue_features": 2990,
+  "raw_entries": 3307,
   "venues_with_multiple_boards": 161,
-  "country_from_coder": 2988,
+  "country_from_coder": 2990,
   "country_from_fallback": 0,
   "country_missing": 0,
-  "city_from_upstream": 1220,
-  "city_from_nearest": 1642,
+  "city_from_upstream": 1221,
+  "city_from_nearest": 1643,
   "city_missing": 126,
   "nearest_city_max_km": 25,
   "exclusions": {
     "defined": 101,
-    "matched_venues": 35,
-    "excluded_entries": 36,
-    "unmatched": 66
+    "matched_venues": 34,
+    "excluded_entries": 35,
+    "unmatched": 67
   },
   "overrides": {
     "defined": 132,
@@ -30,7 +30,7 @@
   "venue_links": {
     "defined": 1844,
     "applied": 1839,
-    "matched_by_proximity": 1,
+    "matched_by_proximity": 2,
     "unmatched": 1,
     "ambiguous": 2,
     "private_refused": 0,
@@ -45,7 +45,7 @@
   "venue_hours": {
     "defined": 1351,
     "applied": 1346,
-    "matched_by_proximity": 1,
+    "matched_by_proximity": 2,
     "unmatched": 1,
     "ambiguous": 2,
     "private_refused": 0,
@@ -60,7 +60,7 @@
   },
   "per_board": {
     "kilter": 1198,
-    "tension": 437,
+    "tension": 439,
     "grasshopper": 43,
     "decoy": 24,
     "soill": 12,
@@ -72,7 +72,7 @@
     "shinywall": 18
   },
   "per_source": {
-    "hangtime": 3161,
+    "hangtime": 3163,
     "curated": 114,
     "quantum": 12,
     "shinywall": 18
@@ -80,14 +80,14 @@
   "sources": {
     "hangtime": {
       "package": "@hangtime/climbing-boards",
-      "version": "1.0.162",
+      "version": "1.0.164",
       "counts": {
         "kilter": {
-          "kept": 1170,
+          "kept": 1169,
           "dropped": 0
         },
         "tension": {
-          "kept": 434,
+          "kept": 436,
           "dropped": 0
         },
         "grasshopper": {
