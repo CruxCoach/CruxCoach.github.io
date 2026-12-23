@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-22T03:30:11.242Z",
-  "venue_features": 2991,
-  "raw_entries": 3308,
+  "generated_at": "2026-12-23T03:30:09.870Z",
+  "venue_features": 2994,
+  "raw_entries": 3311,
   "venues_with_multiple_boards": 161,
-  "country_from_coder": 2991,
+  "country_from_coder": 2994,
   "country_from_fallback": 0,
   "country_missing": 0,
-  "city_from_upstream": 1221,
-  "city_from_nearest": 1644,
+  "city_from_upstream": 1223,
+  "city_from_nearest": 1645,
   "city_missing": 126,
   "nearest_city_max_km": 25,
   "exclusions": {
@@ -59,8 +59,8 @@
     }
   },
   "per_board": {
-    "kilter": 1198,
-    "tension": 440,
+    "kilter": 1200,
+    "tension": 441,
     "grasshopper": 43,
     "decoy": 24,
     "soill": 12,
@@ -72,7 +72,7 @@
     "shinywall": 18
   },
   "per_source": {
-    "hangtime": 3164,
+    "hangtime": 3167,
     "curated": 114,
     "quantum": 12,
     "shinywall": 18
@@ -80,14 +80,14 @@
   "sources": {
     "hangtime": {
       "package": "@hangtime/climbing-boards",
-      "version": "1.0.165",
+      "version": "1.0.166",
       "counts": {
         "kilter": {
-          "kept": 1169,
+          "kept": 1171,
           "dropped": 0
         },
         "tension": {
-          "kept": 437,
+          "kept": 438,
           "dropped": 0
         },
         "grasshopper": {
